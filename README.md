@@ -15,11 +15,23 @@
 
 ---
 
+<!-- PASTEL ANIME PROGRAMMER -->
 <div align="center">
 
-<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Tanisha&backgroundColor=ffdfbf,c0aede,d1d4f9" width="210" alt="Anime-inspired programmer avatar"/>
+<img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500"
+     width="280"
+     alt="Pastel anime-inspired coding aesthetic"
+     />
 
-**୨୧ Your friendly neighborhood developer ୨୧**
+<h3>🌸 ୨୧ Your Little Coding Companion ୨୧ 🌸</h3>
+
+<p>
+  🎀 Powered by creativity, coffee and curiosity 🎀
+</p>
+
+<p>
+  🐱 Coding with a little magic, one line at a time ✨
+</p>
 
 </div>
 
