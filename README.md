@@ -3,29 +3,34 @@
 
 ---
 
+
 <div align="center">
 
-<!-- ✧ NOTEBOOK HERO ✧ -->
+<!-- ✧ PASTEL DEVELOPER JOURNAL ✧ -->
 
-<table width="100%" border="0">
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
 <tr>
-<td align="center" bgcolor="#FFF9F0">
-
-<br/>
-
-<h2>📓 THE DEVELOPER JOURNAL</h2>
-
-<sub>✧ a little space for big ideas, creativity & code ✧</sub>
+<td align="center" bgcolor="#E9DDF8">
 
 <br/><br/>
 
-<!-- STICKY NOTE -->
-
-<table width="78%" border="0">
+<table width="94%" border="0" cellpadding="0" cellspacing="0">
 <tr>
-<td align="center" bgcolor="#F8DDEB">
+<td align="center" bgcolor="#FFF4F8">
 
-<br/>
+<br/><br/>
+
+<h2>📓 ✧ THE DEVELOPER JOURNAL ✧</h2>
+
+<sub><font color="#9876B5">a little space for big ideas, creativity & code</font></sub>
+
+<br/><br/>
+
+<table width="82%" border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td align="center" bgcolor="#F8D8E8">
+
+<br/><br/>
 
 <sub>✿ A LITTLE INTRODUCTION ✿</sub>
 
@@ -43,15 +48,15 @@
 </tr>
 </table>
 
-<br/>
+<br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=19&pause=1200&color=B4779C&center=true&vCenter=true&width=650&lines=Dear+Diary%2C+let's+build+something+amazing...;Exploring+Python+%26+Java+%F0%9F%8C%B8;Turning+ideas+into+real-world+projects+%E2%9C%A8;One+problem%2C+one+solution%2C+one+commit+at+a+time+%F0%9F%92%97" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=19&pause=1200&color=B4779C&center=true&vCenter=true&width=650&lines=Dear+Diary%2C+let's+build+something+amazing...;Exploring+Python+%26+Java+%F0%9F%8C%B8;Turning+ideas+into+real-world+projects+%E2%9C%A8;One+commit+at+a+time+%F0%9F%92%97"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://img.shields.io/badge/♡%20PASSION-Software%20Development-EADCF8?style=for-the-badge&labelColor=F8DDEB" />
+<img src="https://img.shields.io/badge/♡%20PASSION-Software%20Development-EADCF8?style=for-the-badge&labelColor=F4C9DD"/>
 
-<img src="https://img.shields.io/badge/✧%20INTERESTS-AI%20%7C%20Full%20Stack%20%7C%20DSA-DCEBFA?style=for-the-badge&labelColor=EADCF8" />
+<img src="https://img.shields.io/badge/✧%20INTERESTS-AI%20%7C%20Full%20Stack%20%7C%20DSA-DCEBFA?style=for-the-badge&labelColor=EADCF8"/>
 
 <br/><br/>
 
@@ -63,7 +68,16 @@
 </tr>
 </table>
 
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
 </div>
+
+---
+
 
 ---
 
