@@ -1,89 +1,26 @@
 
-
-
----
-
-
 <div align="center">
 
-<!-- ✧ PASTEL DEVELOPER JOURNAL ✧ -->
+<img src="./assets/pastel-hero.svg" width="100%" alt="Tanisha's pastel programmer notebook header"/>
 
-<table width="100%" border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td align="center" bgcolor="#E9DDF8">
+<br/>
 
-<br/><br/>
-
-<table width="94%" border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td align="center" bgcolor="#FFF4F8">
+<a href="https://github.com/Tanishabalaji7">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=3000&pause=900&color=B77DA5&center=true&vCenter=true&width=650&lines=Welcome+to+my+little+coding+world+%E2%9C%A8;Building+ideas+one+line+at+a+time+%F0%9F%8C%B7;Learning+%7C+Creating+%7C+Growing+%F0%9F%92%BB" alt="Typing introduction"/>
+</a>
 
 <br/><br/>
 
-<h2>📓 ✧ THE DEVELOPER JOURNAL ✧</h2>
-
-<sub><font color="#9876B5">a little space for big ideas, creativity & code</font></sub>
-
-<br/><br/>
-
-<table width="82%" border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td align="center" bgcolor="#F8D8E8">
+<img src="https://img.shields.io/badge/B.Tech-IT-E8DDF5?style=for-the-badge&labelColor=FFF4F8&color=E8DDF5"/>
+<img src="https://img.shields.io/badge/CGPA-9.3-F5D9E8?style=for-the-badge&labelColor=FFF4F8&color=F5D9E8"/>
+<img src="https://img.shields.io/badge/LeetCode-150%2B-DCEAF5?style=for-the-badge&labelColor=FFF4F8&color=DCEAF5"/>
 
 <br/><br/>
 
-<sub>✿ A LITTLE INTRODUCTION ✿</sub>
-
-<h1>🌷 TANISHA BALAJI</h1>
-
-<strong>B.Tech IT Student · Aspiring Software Engineer</strong>
-
-<br/><br/>
-
-<sub>♡ Learning · Building · Growing · Creating ♡</sub>
-
-<br/><br/>
-
-</td>
-</tr>
-</table>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=19&pause=1200&color=B4779C&center=true&vCenter=true&width=650&lines=Dear+Diary%2C+let's+build+something+amazing...;Exploring+Python+%26+Java+%F0%9F%8C%B8;Turning+ideas+into+real-world+projects+%E2%9C%A8;One+commit+at+a+time+%F0%9F%92%97"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/♡%20PASSION-Software%20Development-EADCF8?style=for-the-badge&labelColor=F4C9DD"/>
-
-<img src="https://img.shields.io/badge/✧%20INTERESTS-AI%20%7C%20Full%20Stack%20%7C%20DSA-DCEBFA?style=for-the-badge&labelColor=EADCF8"/>
-
-<br/><br/>
-
-<em>✎ "Turning curiosity into code, one commit at a time."</em>
-
-<br/><br/>
-
-</td>
-</tr>
-</table>
-
-<br/><br/>
-
-</td>
-</tr>
-</table>
+*“A little progress every day adds up to big results.”* 🌸
 
 </div>
 
----
-
-
----
-
-
-
----
 
 <!-- PASTEL ANIME PROGRAMMER -->
 <div align="center">
