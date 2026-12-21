@@ -8,7 +8,21 @@
 
 <br/>
 
-**｡ﾟ•┈୨♡୧┈•ﾟ｡ Welcome to my little coding world ｡ﾟ•┈୨♡୧┈•ﾟ｡**
+<div align="center">
+
+<img
+  src="https://api.dicebear.com/9.x/lorelei/svg?seed=Tanisha&backgroundColor=ffdfbf,c0aede,d1d4f9&hair=long&hairColor=2e1a47&earrings=stud&eyes=happy&glasses=none&mouth=smile"
+  width="230"
+  alt="Pastel anime-inspired programmer avatar"
+/>
+
+<h3>🌸 Your little coding companion 🌸</h3>
+
+<p>
+  💗 Code • Create • Dream • Repeat 💗
+</p>
+
+</div>
 
 </div>
 
