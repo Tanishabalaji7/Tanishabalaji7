@@ -98,47 +98,71 @@ me = Tanisha()
 
 ---
 
-## 🧁 My Little Projects
+
+## 🎀 My Little Projects
 
 <div align="center">
 
+<table>
+<tr>
+<td width="50%" align="center">
+
 ### 🧠 BriefReady
 
-**AI-Powered Document Analysis**
+<img src="https://img.shields.io/badge/AI-Powered-EADCF8?style=for-the-badge" />
 
-An intelligent document analysis application designed to extract and organize client project requirements with a human approval workflow.
+An AI-powered document analysis platform with a human approval workflow.
 
-`AI Integration` `Document Processing` `Workflow Automation`
+**Tech & Focus**
+
+`AI` `Document Processing` `Automation`
 
 <a href="https://github.com/Tanishabalaji7/BriefReady">
-<img src="https://img.shields.io/badge/Explore%20Project-E8DDF8?style=for-the-badge&logo=github&logoColor=67458A"/>
+<img src="https://img.shields.io/badge/Explore%20Project-DCC6F2?style=for-the-badge&logo=github&logoColor=67458A"/>
 </a>
 
-<br/><br/>
+</td>
+<td width="50%" align="center">
 
 ### 🥗 NutriTrack
 
-**AI-Powered Nutrition Tracker**
+<img src="https://img.shields.io/badge/AI-Nutrition%20Tracker-FCE0EB?style=for-the-badge" />
 
-A nutrition tracking application with meal logging, calorie calculations, user profiles and a Gemini-powered chatbot.
+A nutrition tracking application with meal logging, calorie calculations and a Gemini-powered chatbot.
 
-`Java` `SQLite` `HTML` `CSS` `JavaScript` `Gemini AI`
+**Tech & Focus**
+
+`Java` `SQLite` `JavaScript` `Gemini AI`
 
 <a href="https://github.com/Tanishabalaji7/nutriTrack">
-<img src="https://img.shields.io/badge/Explore%20Project-FCE4EC?style=for-the-badge&logo=github&logoColor=B4779C"/>
+<img src="https://img.shields.io/badge/Explore%20Project-F4C9DD?style=for-the-badge&logo=github&logoColor=995477"/>
 </a>
 
-<br/><br/>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 
 ### 🏃 SprintLab
 
-**Sports Biomechanics & Performance Analysis**
+<img src="https://img.shields.io/badge/Sports-AI%20Biomechanics-DCEBFA?style=for-the-badge" />
 
 An athletics-focused platform exploring sprint video analysis, AI-assisted feedback, performance tracking and training insights.
 
+**Tech & Focus**
+
 `Computer Vision` `Sports Technology` `AI` `Full Stack`
 
+</td>
+</tr>
+</table>
+
 </div>
+
+<p align="center">
+  🌷 <i>Small ideas, big dreams, and lots of code!</i> 🌷
+</p>
+
 
 ---
 
