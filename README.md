@@ -1,34 +1,41 @@
 
+
+
+---
+
 <div align="center">
 
-<!-- NOTEBOOK HERO -->
+<!-- ✧ NOTEBOOK HERO ✧ -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFF9F0&height=300&section=header&text=📓%20MY%20DEVELOPER%20JOURNAL&fontSize=27&fontColor=987A9D&fontAlignY=18" width="100%"/>
-
-<table>
+<table width="100%" border="0">
 <tr>
-<td align="center" width="100%">
+<td align="center" bgcolor="#FFF9F0">
 
 <br/>
 
-<img src="https://img.shields.io/badge/✿%20HELLO,%20I'M%20TANISHA%20✿-E9DDFB?style=for-the-badge&labelColor=F8DDEB&color=E9DDFB" />
+<h2>📓 THE DEVELOPER JOURNAL</h2>
+
+<sub>✧ a little space for big ideas, creativity & code ✧</sub>
 
 <br/><br/>
 
-# 🌷 Tanisha Balaji
+<!-- STICKY NOTE -->
 
-### ୨୧ B.Tech IT Student · Developer in Progress ୨୧
-
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=19&pause=1000&color=B4779C&center=true&vCenter=true&width=600&lines=Dear+Diary%2C+today+I'm+building+something+new...;Learning+Python+%26+Java+%F0%9F%8C%B8;Turning+little+ideas+into+big+projects+%E2%9C%A8;One+commit+at+a+time+%F0%9F%92%97"/>
-
-<br/>
-
-🌸 Code · Create · Learn · Repeat 🌸
+<table width="78%" border="0">
+<tr>
+<td align="center" bgcolor="#F8DDEB">
 
 <br/>
 
-<img src="https://img.shields.io/badge/Currently-Learning%20%26%20Building-DCEBFA?style=flat-square"/>
-<img src="https://img.shields.io/badge/Status-Fueled%20by%20Curiosity-FCE4EC?style=flat-square"/>
+<sub>✿ A LITTLE INTRODUCTION ✿</sub>
+
+<h1>🌷 TANISHA BALAJI</h1>
+
+<strong>B.Tech IT Student · Aspiring Software Engineer</strong>
+
+<br/><br/>
+
+<sub>♡ Learning · Building · Growing · Creating ♡</sub>
 
 <br/><br/>
 
@@ -36,13 +43,30 @@
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FCE4EC&height=5&section=header" width="85%"/>
+<br/>
 
-**✎ A little corner of the internet, filled with code and dreams.**
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=19&pause=1200&color=B4779C&center=true&vCenter=true&width=650&lines=Dear+Diary%2C+let's+build+something+amazing...;Exploring+Python+%26+Java+%F0%9F%8C%B8;Turning+ideas+into+real-world+projects+%E2%9C%A8;One+problem%2C+one+solution%2C+one+commit+at+a+time+%F0%9F%92%97" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/♡%20PASSION-Software%20Development-EADCF8?style=for-the-badge&labelColor=F8DDEB" />
+
+<img src="https://img.shields.io/badge/✧%20INTERESTS-AI%20%7C%20Full%20Stack%20%7C%20DSA-DCEBFA?style=for-the-badge&labelColor=EADCF8" />
+
+<br/><br/>
+
+<em>✎ "Turning curiosity into code, one commit at a time."</em>
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
+
 
 
 ---
