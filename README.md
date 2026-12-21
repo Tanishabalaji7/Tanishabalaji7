@@ -2,13 +2,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:010736,50:263B91,100:687EFF&height=220&section=header&text=TANISHA%20BALAJI&fontSize=48&fontColor=FCF1D0&fontAlignY=38&desc=BUILDING%20%7C%20LEARNING%20%7C%20INNOVATING&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCE4EC,50:E6D5F7,100:D6E8FF&height=230&section=header&text=Tanisha%20Balaji&fontSize=55&fontColor=67458A&fontAlignY=38&desc=Building%20%7C%20Learning%20%7C%20Innovating&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=687EFF&center=true&vCenter=true&width=800&lines=Hey%2C+I'm+Tanisha+%F0%9F%91%8B;B.Tech+IT+Student;Full+Stack+Development+Enthusiast;AI+%26+Software+Engineering+Explorer;Turning+Ideas+Into+Real+Projects+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1000&color=B477C9&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Tanisha+%F0%9F%8C%B8;B.Tech+IT+Student+%F0%9F%92%BB;Full+Stack+Developer+in+Progress+%E2%9C%A8;Building+Ideas+Into+Reality+%F0%9F%92%97" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Tanishabalaji7&style=for-the-badge&color=687EFF&label=PROFILE+VIEWS" />
+**｡ﾟ•┈୨♡୧┈•ﾟ｡ Welcome to my little coding world ｡ﾟ•┈୨♡୧┈•ﾟ｡**
 
 </div>
 
