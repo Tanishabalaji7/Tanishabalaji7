@@ -17,7 +17,7 @@
 
 <div align="center">
 
-<img src="https://api.dicebear.com/9.x/lorelei/svg?seed=Tanisha&backgroundColor=ffdfbf,c0aede,d1d4f9&hair=long&hairColor=2e1a47&eyes=happy&mouth=smile" width="210" alt="Anime-inspired programmer avatar"/>
+<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Tanisha&backgroundColor=ffdfbf,c0aede,d1d4f9" width="210" alt="Anime-inspired programmer avatar"/>
 
 **୨୧ Your friendly neighborhood developer ୨୧**
 
