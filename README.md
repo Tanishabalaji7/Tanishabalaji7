@@ -1,17 +1,49 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCE4EC,50:E6D5F7,100:D6E8FF&height=230&section=header&text=Tanisha%20Balaji&fontSize=55&fontColor=67458A&fontAlignY=38&desc=Building%20%7C%20Learning%20%7C%20Innovating&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
+<!-- NOTEBOOK HERO -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1000&color=B477C9&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Tanisha+%F0%9F%8C%B8;B.Tech+IT+Student+%F0%9F%92%BB;Full+Stack+Developer+in+Progress+%E2%9C%A8;Building+Ideas+Into+Reality+%F0%9F%92%97" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FFF9F0&height=300&section=header&text=📓%20MY%20DEVELOPER%20JOURNAL&fontSize=27&fontColor=987A9D&fontAlignY=18" width="100%"/>
+
+<table>
+<tr>
+<td align="center" width="100%">
 
 <br/>
 
-**🌸 Welcome to my little coding world 🌸**
+<img src="https://img.shields.io/badge/✿%20HELLO,%20I'M%20TANISHA%20✿-E9DDFB?style=for-the-badge&labelColor=F8DDEB&color=E9DDFB" />
 
-💗 Code • Create • Dream • Repeat 💗
+<br/><br/>
+
+# 🌷 Tanisha Balaji
+
+### ୨୧ B.Tech IT Student · Developer in Progress ୨୧
+
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=19&pause=1000&color=B4779C&center=true&vCenter=true&width=600&lines=Dear+Diary%2C+today+I'm+building+something+new...;Learning+Python+%26+Java+%F0%9F%8C%B8;Turning+little+ideas+into+big+projects+%E2%9C%A8;One+commit+at+a+time+%F0%9F%92%97"/>
+
+<br/>
+
+🌸 Code · Create · Learn · Repeat 🌸
+
+<br/>
+
+<img src="https://img.shields.io/badge/Currently-Learning%20%26%20Building-DCEBFA?style=flat-square"/>
+<img src="https://img.shields.io/badge/Status-Fueled%20by%20Curiosity-FCE4EC?style=flat-square"/>
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FCE4EC&height=5&section=header" width="85%"/>
+
+**✎ A little corner of the internet, filled with code and dreams.**
 
 </div>
+
+---
+
 
 ---
 
